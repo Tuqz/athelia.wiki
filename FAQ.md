@@ -1,5 +1,3 @@
-#FAQ
-
 Table of Contents:  
 * [Is Athelia a Minecraft clone?](#minecraftclone)
 * [What do you mean by 'realistic'?](#realistic)
