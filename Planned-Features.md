@@ -1,5 +1,3 @@
-#Planned Features
-
 ##List of Features
 * **Blocks**: As with games like Infiniminer and Minecraft, the game will feature a grid with blocks on it. However, there will also be additional grids, that can have any orientation with regards to the main grid. This allows, for example, ships to be built, and trees to fall after being cut.
 * **Mechanical Systems**: The game will feature mechanical systems. This includes axes, hinges, etc. This clearly needs the additional grids mentioned before, as mechanics implies moving parts. This could for example be used to create a cart with wheels, being pulled by oxes.
