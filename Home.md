@@ -9,6 +9,6 @@ This wiki is the official documentation for the Athelia project. Therefore it wi
 
 ##Index:
 * [Planned Features](https://github.com/Tuqz/athelia/wiki/Planned-Features)  
-* [List of Features in Implementation Order]()  
+* [List of Features in Implementation Order](https://github.com/Tuqz/athelia/wiki/List-of-Features-in-Implementation-Order)  
 * [FAQ](https://github.com/Tuqz/athelia/wiki/FAQ)  
 * [Building Athelia](https://github.com/Tuqz/athelia/wiki/Building-Athelia)  
