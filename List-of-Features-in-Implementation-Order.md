@@ -1,6 +1,6 @@
 This is the official road map for Athelia. Be aware that this list is not static and will change in time.
 
-##Phase One
+##Phase One (Active)
 * Core Game
     * Graphics
     * Simple Physics and Player Movement
